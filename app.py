@@ -7,8 +7,8 @@ nltk.download('vader_lexicon')
 # ----------------------------
 # Page setup
 # ----------------------------
-st.set_page_config(page_title="Civics Blast Off", layout="centered")
-st.title("🚀 Civics Blast Off ")
+st.set_page_config(page_title="CitiZen", layout="centered")
+st.title("🚀 CitiZen ")
 st.write("Where your Civic Knowledge Rockets")
 
 BASE_DIR = os.path.dirname(__file__)
