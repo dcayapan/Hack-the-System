@@ -49,7 +49,7 @@ if "chat_history" not in st.session_state:
     st.session_state.chat_history = []
 
 responses = {
-    "how do i report a pothole": "You can report potholes through the city's official reporting form or mobile app. Would you like the link?",
+    "how do i report a pothole": "You can report potholes in Davis online by visiting www.cityofdavis.org/report or call Public Works at (530) 757-5686. You’ll need the street address or nearest intersection. The city typically responds within 5-7 business days.",
     "trash not collected": "If your trash wasn’t collected, call the city's Waste Management hotline or submit a service request online.",
     "streetlight not working": "You can report broken streetlights on the city’s reporting portal. Provide the pole number if possible.",
     "graffiti": "Graffiti can be reported online. Include the address and a picture if you can.",
