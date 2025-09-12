@@ -8,7 +8,7 @@ This project was built for the Hack the System hackathon. It’s a simple civic 
 - A forum page with a quick sentiment analysis on posts
 
 ## Live Demo
-Check it out here: [Streamlit App]([https://your-streamlit-link.streamlit.app](https://hack-the-system-ksvthenxd7jek6kkhx46za.streamlit.app/))
+Check it out here: [Streamlit App](https://hack-the-system-ksvthenxd7jek6kkhx46za.streamlit.app/)
 
 ## Run it Yourself
 If you want to try it locally:  
