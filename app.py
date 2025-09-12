@@ -9,7 +9,7 @@ nltk.download('vader_lexicon')
 # ----------------------------
 st.set_page_config(page_title="CitiZen", layout="centered")
 st.title("🚀 CitiZen ")
-st.write("Where your Civic Knowledge Rockets")
+st.write("Complete Civic Missions, Level Up Your City")
 
 BASE_DIR = os.path.dirname(__file__)
 
@@ -50,12 +50,12 @@ if "chat_history" not in st.session_state:
 
 responses = {
     "how do i report a pothole": "You can report potholes in Davis online by visiting www.cityofdavis.org/report or call Public Works at (530) 757-5686. You’ll need the street address or nearest intersection. The city typically responds within 5-7 business days.",
-    "trash not collected": "If your trash wasn’t collected, call the city's Waste Management hotline or submit a service request online.",
+    "trash not collected": "For missed trash pickup, contact Davis Waste Removal at (530) 756-3739. Have your address ready and mention which service was missed (garbage, recycling, or organics). They usually reschedule pickup within 1-2 days.",
     "streetlight not working": "You can report broken streetlights on the city’s reporting portal. Provide the pole number if possible.",
     "graffiti": "Graffiti can be reported online. Include the address and a picture if you can.",
     "noise complaint": "Noise complaints can be reported to the city’s non-emergency line or submitted online.",
     "lost pet": "Check the city’s Animal Services website or visit your local shelter. You can also file a lost pet report there.",
-    "parking violation": "For parking violations, contact the Parking Enforcement office or submit a request online.",
+    "parking violation": "You can contest parking tickets online by visiting www.cityofdavis.org/parking or mail a written appeal to Davis Parking Services, 23 Russell Blvd. Include your ticket number, license plate, and reason for appeal. You have 21 days from the citation date.",
     "public safety concern": "If it’s an emergency, call 911. Otherwise, use the non-emergency police number or submit a civic concern form online.",
     "help": "I can answer FAQs like 'how do I report a pothole', 'streetlight not working', 'trash not collected', etc."
 }
